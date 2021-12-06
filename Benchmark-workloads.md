@@ -25,9 +25,9 @@ istioctl dashboard zipkin
 6. Deploy the workload
 ```bash
 cd ~/vswarm
-export AWS_SECRET_KEY=RN4zC0xH1YNf/VQN8WKM1H62RQpP9MSL65BbCwyi
-export AWS_ACCESS_KEY=AKIAVGEGVPLSLC26V7XH
-export AWS_ELASTICACHE_URL=test1.0vgvbw.0001.usw1.cache.amazonaws.com:6379
+export AWS_SECRET_KEY=""
+export AWS_ACCESS_KEY=""
+export AWS_ELASTICACHE_URL="jn3297gu.cache.amazonaws.com:6379"
 ./tools/kn_deploy.sh ./benchmarks/[benchmark]/knative_yamls/ec/service-*
 ```
 7. Benchmark and view logs
