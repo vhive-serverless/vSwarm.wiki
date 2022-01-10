@@ -4,7 +4,7 @@
 # clone vhive repo. 
 git clone https://github.com/ease-lab/vhive
 # clone vswarm repo 
-git clone https://ease-lab/ease-labvswarm
+git clone https://github.com/ease-lab/vswarm
 cd ~/vhive
 ./scripts/cloudlab/setup_node.sh stock-only
 ```
