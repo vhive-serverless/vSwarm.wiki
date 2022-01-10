@@ -15,7 +15,7 @@ sudo containerd
 4. in a new terminal, start the cluster
 ```bash
 cd ~/vhive
-./scripts/cloudlab/create_one_node_cluster.sh stock-only
+./scripts/cluster/create_one_node_cluster.sh stock-only
 ```
 6. Generate experiment yamls
 ```bash
